@@ -205,8 +205,8 @@
 <circle cx="863.5" cy="318.6" r="29.5" fill="none" stroke="#C6FF00" stroke-width="1" opacity="0"><animate attributeName="r" values="29.5;55.5" dur="3.73s" begin="-1.87s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.16;0" dur="3.73s" begin="-1.87s" repeatCount="indefinite"/></circle>
 <circle cx="604.8" cy="404.4" r="30.8" fill="none" stroke="#A97BFF" stroke-width="1" opacity="0"><animate attributeName="r" values="30.8;56.8" dur="3.97s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.16;0" dur="3.97s" begin="-0.00s" repeatCount="indefinite"/></circle>
 <circle cx="604.8" cy="404.4" r="30.8" fill="none" stroke="#A97BFF" stroke-width="1" opacity="0"><animate attributeName="r" values="30.8;56.8" dur="3.84s" begin="-1.92s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.16;0" dur="3.84s" begin="-1.92s" repeatCount="indefinite"/></circle>
-<circle cx="230.3" cy="334.9" r="32.3" fill="none" stroke="#A97BFF" stroke-width="1" opacity="0"><animate attributeName="r" values="32.3;58.3" dur="3.09s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.16;0" dur="3.09s" begin="-0.00s" repeatCount="indefinite"/></circle>
-<circle cx="230.3" cy="334.9" r="32.3" fill="none" stroke="#A97BFF" stroke-width="1" opacity="0"><animate attributeName="r" values="32.3;58.3" dur="3.49s" begin="-1.75s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.16;0" dur="3.49s" begin="-1.75s" repeatCount="indefinite"/></circle>
+<circle cx="230.3" cy="334.9" r="32.4" fill="none" stroke="#A97BFF" stroke-width="1" opacity="0"><animate attributeName="r" values="32.4;58.4" dur="3.09s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.16;0" dur="3.09s" begin="-0.00s" repeatCount="indefinite"/></circle>
+<circle cx="230.3" cy="334.9" r="32.4" fill="none" stroke="#A97BFF" stroke-width="1" opacity="0"><animate attributeName="r" values="32.4;58.4" dur="3.49s" begin="-1.75s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.16;0" dur="3.49s" begin="-1.75s" repeatCount="indefinite"/></circle>
 <circle cx="205.4" cy="156.8" r="38.0" fill="none" stroke="#A97BFF" stroke-width="1" opacity="0"><animate attributeName="r" values="38.0;64.0" dur="3.66s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.16;0" dur="3.66s" begin="-0.00s" repeatCount="indefinite"/></circle>
 <circle cx="205.4" cy="156.8" r="38.0" fill="none" stroke="#A97BFF" stroke-width="1" opacity="0"><animate attributeName="r" values="38.0;64.0" dur="3.99s" begin="-2.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.16;0" dur="3.99s" begin="-2.00s" repeatCount="indefinite"/></circle>
   </g>
@@ -254,10 +254,10 @@
   <g opacity="0">
     <animate attributeName="opacity" dur="29.4s" repeatCount="indefinite"
              values="0;0;0;1;1;0;0" keyTimes="0;0.47423;0.49759;0.49959;0.60401;0.61401;1"/>
-    <circle cx="230.3" cy="334.9" r="41.3" fill="none" stroke="#4285F4"
+    <circle cx="230.3" cy="334.9" r="41.4" fill="none" stroke="#4285F4"
             stroke-width="5" opacity="0.18"/>
     <g>
-      <polygon points="282.6,334.9 278.0,356.2 265.3,373.8 246.4,384.7 224.8,387.0 204.1,380.2 187.9,365.7 179.1,345.8 179.1,324.1 187.9,304.2 204.1,289.6 224.8,282.9 246.4,285.2 265.3,296.1 278.0,313.7" fill="none" stroke="#4285F4" stroke-width="1.1" opacity="0.55"/>
+      <polygon points="282.6,334.9 278.1,356.2 265.3,373.8 246.4,384.7 224.8,387.0 204.1,380.3 187.9,365.7 179.1,345.8 179.1,324.0 187.9,304.2 204.1,289.6 224.8,282.9 246.4,285.1 265.3,296.0 278.1,313.6" fill="none" stroke="#4285F4" stroke-width="1.1" opacity="0.55"/>
       <animateTransform attributeName="transform" type="rotate" additive="sum"
                          from="0 230.3 334.9" to="360 230.3 334.9"
                          dur="10s" repeatCount="indefinite"/>
@@ -283,7 +283,7 @@
     <clipPath id="clip0"><circle cx="622.1" cy="184.5" r="28.6"/></clipPath>
     <circle cx="622.1" cy="184.5" r="28.6" fill="#16161D"/>
     <g>
-      <path d="M 602.1 180.2 a 14.3 6.3 0 1 0 31.5 1.4"
+      <path d="M 602.1 180.2 a 14.3 6.3 0 1 0 31.4 1.4"
             fill="none" stroke="#f1e05a" stroke-width="1.4" opacity="0.55" clip-path="url(#clip0)"/>
       <path d="M 613.6 198.8 a 10.0 5.1 166 1 1 21.4 2.9"
             fill="none" stroke="#f1e05a" stroke-width="1.1" opacity="0.4" clip-path="url(#clip0)"/>
@@ -336,26 +336,26 @@
       <animate attributeName="opacity" dur="29.4s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.30694;0.42321;1"/>
       <path d="M 583.2 399.8 a 15.4 6.8 0 1 0 33.9 1.5"
             fill="none" stroke="#A97BFF" stroke-width="1.5" opacity="0.55" clip-path="url(#clip3)"/>
-      <path d="M 595.5 419.8 a 10.8 5.6 262 1 1 23.1 3.1"
+      <path d="M 595.5 419.8 a 10.8 5.5 262 1 1 23.1 3.1"
             fill="none" stroke="#A97BFF" stroke-width="1.2" opacity="0.4" clip-path="url(#clip3)"/>
       <circle cx="604.8" cy="404.4" r="30.8" fill="none" stroke="#A97BFF" stroke-width="2"/>
     </g>
   </g>
 
   <g class="planet">
-    <clipPath id="clip4"><circle cx="230.3" cy="334.9" r="32.3"/></clipPath>
-    <circle cx="230.3" cy="334.9" r="32.3" fill="#16161D"/>
+    <clipPath id="clip4"><circle cx="230.3" cy="334.9" r="32.4"/></clipPath>
+    <circle cx="230.3" cy="334.9" r="32.4" fill="#16161D"/>
     <g>
       <animate attributeName="opacity" dur="29.4s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.47423;0.60401;1"/>
-      <circle cx="230.3" cy="334.9" r="32.3" fill="none" stroke="#A7A7CA" stroke-width="2"/>
+      <circle cx="230.3" cy="334.9" r="32.4" fill="none" stroke="#A7A7CA" stroke-width="2"/>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" dur="29.4s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.47423;0.60401;1"/>
-      <path d="M 207.6 330.1 a 16.2 7.1 0 1 0 35.5 1.6"
+      <path d="M 207.6 330.1 a 16.2 7.1 0 1 0 35.6 1.6"
             fill="none" stroke="#A97BFF" stroke-width="1.6" opacity="0.55" clip-path="url(#clip4)"/>
-      <path d="M 220.6 351.1 a 11.3 5.8 261 1 1 24.2 3.2"
+      <path d="M 220.6 351.1 a 11.3 5.8 261 1 1 24.3 3.2"
             fill="none" stroke="#A97BFF" stroke-width="1.3" opacity="0.4" clip-path="url(#clip4)"/>
-      <circle cx="230.3" cy="334.9" r="32.3" fill="none" stroke="#A97BFF" stroke-width="2"/>
+      <circle cx="230.3" cy="334.9" r="32.4" fill="none" stroke="#A97BFF" stroke-width="2"/>
     </g>
   </g>
 
@@ -402,10 +402,10 @@
              values="0;0;0.9;0;0" keyTimes="0;0.42321;0.42621;0.47321;1"/>
   </circle>
 
-  <circle cx="230.3" cy="334.9" r="32.3" fill="none" stroke="#C6FF00"
+  <circle cx="230.3" cy="334.9" r="32.4" fill="none" stroke="#C6FF00"
           stroke-width="1.6" opacity="0">
     <animate attributeName="r" dur="29.4s" repeatCount="indefinite"
-             values="32.3;32.3;54.3;32.3" keyTimes="0;0.60401;0.65401;1"/>
+             values="32.4;32.4;54.4;32.4" keyTimes="0;0.60401;0.65401;1"/>
     <animate attributeName="opacity" dur="29.4s" repeatCount="indefinite"
              values="0;0;0.9;0;0" keyTimes="0;0.60401;0.60701;0.65401;1"/>
   </circle>
@@ -464,12 +464,12 @@
 
   <g font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" text-anchor="end">
     <text x="182.9" y="330.9" font-size="13" fill="#B7B7FF" font-weight="600">SetEditPlus</text>
-    <text x="182.9" y="348.9" font-size="10.5" fill="#A7A7CA">★ 81   Kotlin</text>
+    <text x="182.9" y="348.9" font-size="10.5" fill="#A7A7CA">★ 82   Kotlin</text>
   </g>
 
   <g font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" text-anchor="end">
     <text x="153.2" y="152.8" font-size="13" fill="#B7B7FF" font-weight="600">Nightzuku</text>
-    <text x="153.2" y="170.8" font-size="10.5" fill="#A7A7CA">★ 380   Kotlin</text>
+    <text x="153.2" y="170.8" font-size="10.5" fill="#A7A7CA">★ 381   Kotlin</text>
   </g>
   </g>
 
@@ -510,7 +510,7 @@
     </g>
   </g>
 
-  <g transform="translate(248.5 309.5) rotate(-54.3)" opacity="0">
+  <g transform="translate(248.6 309.5) rotate(-54.3)" opacity="0">
     <animate attributeName="opacity" dur="29.4s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.60401;0.61601;1"/>
     <g>
       <animateTransform attributeName="transform" type="scale" additive="sum" dur="29.4s" repeatCount="indefinite" values="1;1;1.3;0.92;1;1" keyTimes="0;0.60401;0.62401;0.65401;0.68401;1"/>
