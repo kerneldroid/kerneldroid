@@ -218,7 +218,7 @@
     <circle cx="824.6" cy="221.0" r="37.4" fill="none" stroke="#4285F4"
             stroke-width="5" opacity="0.18"/>
     <g>
-      <polygon points="873.0,221.0 868.8,240.7 857.0,257.0 839.5,267.1 819.5,269.2 800.3,263.0 785.4,249.5 777.2,231.1 777.2,210.9 785.4,192.5 800.3,179.1 819.5,172.8 839.5,174.9 857.0,185.0 868.8,201.3" fill="none" stroke="#4285F4" stroke-width="1.1" opacity="0.55"/>
+      <polygon points="873.0,221.0 868.8,240.7 857.0,257.0 839.5,267.1 819.5,269.2 800.4,263.0 785.4,249.5 777.2,231.1 777.2,210.9 785.4,192.5 800.4,179.1 819.5,172.8 839.5,174.9 857.0,185.0 868.8,201.3" fill="none" stroke="#4285F4" stroke-width="1.1" opacity="0.55"/>
       <animateTransform attributeName="transform" type="rotate" additive="sum"
                          from="0 824.6 221.0" to="360 824.6 221.0"
                          dur="10s" repeatCount="indefinite"/>
@@ -231,7 +231,7 @@
     <circle cx="842.5" cy="332.0" r="38.2" fill="none" stroke="#4285F4"
             stroke-width="5" opacity="0.18"/>
     <g>
-      <polygon points="891.7,332.0 887.4,352.0 875.4,368.5 857.7,378.8 837.3,380.9 817.9,374.6 802.7,360.9 794.4,342.2 794.4,321.7 802.7,303.0 817.9,289.3 837.3,283.0 857.7,285.2 875.4,295.4 887.4,311.9" fill="none" stroke="#4285F4" stroke-width="1.1" opacity="0.55"/>
+      <polygon points="891.7,332.0 887.4,352.0 875.4,368.5 857.7,378.7 837.3,380.9 817.9,374.6 802.7,360.9 794.4,342.2 794.4,321.7 802.7,303.0 817.9,289.3 837.3,283.0 857.7,285.2 875.4,295.4 887.4,311.9" fill="none" stroke="#4285F4" stroke-width="1.1" opacity="0.55"/>
       <animateTransform attributeName="transform" type="rotate" additive="sum"
                          from="0 842.5 332.0" to="360 842.5 332.0"
                          dur="10s" repeatCount="indefinite"/>
@@ -257,7 +257,7 @@
     <circle cx="230.3" cy="334.9" r="41.3" fill="none" stroke="#4285F4"
             stroke-width="5" opacity="0.18"/>
     <g>
-      <polygon points="282.6,334.9 278.1,356.2 265.3,373.8 246.4,384.7 224.8,387.0 204.1,380.3 187.9,365.7 179.1,345.8 179.1,324.0 187.9,304.2 204.1,289.6 224.8,282.9 246.4,285.2 265.3,296.0 278.1,313.6" fill="none" stroke="#4285F4" stroke-width="1.1" opacity="0.55"/>
+      <polygon points="282.6,334.9 278.1,356.2 265.3,373.8 246.4,384.7 224.8,387.0 204.1,380.3 187.9,365.7 179.1,345.8 179.1,324.1 187.9,304.2 204.1,289.6 224.8,282.9 246.4,285.2 265.3,296.0 278.1,313.6" fill="none" stroke="#4285F4" stroke-width="1.1" opacity="0.55"/>
       <animateTransform attributeName="transform" type="rotate" additive="sum"
                          from="0 230.3 334.9" to="360 230.3 334.9"
                          dur="10s" repeatCount="indefinite"/>
@@ -353,7 +353,7 @@
       <animate attributeName="opacity" dur="29.4s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.47491;0.60524;1"/>
       <path d="M 207.6 330.1 a 16.2 7.1 0 1 0 35.6 1.6"
             fill="none" stroke="#A97BFF" stroke-width="1.6" opacity="0.55" clip-path="url(#clip4)"/>
-      <path d="M 220.6 351.1 a 11.3 5.8 261 1 1 24.3 3.2"
+      <path d="M 220.6 351.1 a 11.3 5.8 261 1 1 24.2 3.2"
             fill="none" stroke="#A97BFF" stroke-width="1.3" opacity="0.4" clip-path="url(#clip4)"/>
       <circle cx="230.3" cy="334.9" r="32.3" fill="none" stroke="#A97BFF" stroke-width="2"/>
     </g>
@@ -469,7 +469,7 @@
 
   <g font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" text-anchor="end">
     <text x="153.2" y="152.8" font-size="13" fill="#B7B7FF" font-weight="600">Nightzuku</text>
-    <text x="153.2" y="170.8" font-size="10.5" fill="#A7A7CA">★ 408   Kotlin</text>
+    <text x="153.2" y="170.8" font-size="10.5" fill="#A7A7CA">★ 409   Kotlin</text>
   </g>
   </g>
 
@@ -510,7 +510,7 @@
     </g>
   </g>
 
-  <g transform="translate(248.6 309.5) rotate(-54.3)" opacity="0">
+  <g transform="translate(248.5 309.5) rotate(-54.3)" opacity="0">
     <animate attributeName="opacity" dur="29.4s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.60524;0.61724;1"/>
     <g>
       <animateTransform attributeName="transform" type="scale" additive="sum" dur="29.4s" repeatCount="indefinite" values="1;1;1.3;0.92;1;1" keyTimes="0;0.60524;0.62524;0.65524;0.68524;1"/>
